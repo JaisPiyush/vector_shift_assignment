@@ -1,0 +1,6 @@
+VectorShift - Integrations Technical Assessment Instructions.pdf
+__pycache__/
+.venv/
+*.pyc
+.env
+.DS_Store
